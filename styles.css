@@ -1,0 +1,17 @@
+* { box-sizing: border-box; }
+:root{ --bg:#fafafa; --card:#fff; --accent:#111827; --muted:#9aa4ad; --line:#e6e6e6; }
+body{ font-family: 'Segoe UI', Roboto, system-ui, -apple-system, 'Helvetica Neue', Arial; background:var(--bg); color:var(--accent); margin:0; padding:32px; }
+.container{ max-width:880px; margin:24px auto; background:var(--card); padding:36px; border-radius:12px; box-shadow:0 6px 30px rgba(15,23,42,0.06); border:2px solid rgba(0,0,0,0.04); }
+ h1{ margin:0 0 18px 0; font-weight:600; }
+ .task-form{ display:flex; gap:12px; align-items:center; margin-bottom:18px; }
+ #task-input{ flex:1; padding:16px 18px; border-radius:12px; border:3px solid rgba(15,23,42,0.08); font-size:18px; outline:none; }
+ #task-input::placeholder{ color:var(--muted); font-weight:400; }
+ .enter-btn{ background:#000; color:#fff; border:none; width:52px; height:44px; border-radius:10px; cursor:pointer; font-size:20px; }
+ .task-list{ list-style:none; padding:0; margin:0; }
+ .task-item{ display:flex; align-items:center; gap:18px; padding:16px 6px; border-bottom:4px solid var(--line); }
+ .task-item:last-child{ border-bottom:none; }
+ .task-item input[type="checkbox"]{ width:22px; height:22px; }
+ .task-desc{ flex:1; font-size:18px; }
+ .task-item.completed .task-desc{ text-decoration:line-through; color:var(--muted); }
+ .delete-btn{ background:#111827; color:#fff; border:none; width:36px; height:36px; border-radius:6px; cursor:pointer; }
+ @media (max-width:520px){ .container{ padding:18px; } #task-input{ font-size:16px; } }
